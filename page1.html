@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Салон красоты</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+    <div class="logo-area">
+        <div class="logo"></div>
+        <div class="site-title">Velvet</div>
+    </div>
+
+    <button class="burger-btn" id="burgerBtn" aria-label="Меню">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <nav class="nav" id="mainNav">
+        <a href="index.html" class="nav-link active">Главная</a>
+        <a href="#about" class="nav-link">О нас</a>
+        <a href="page1.html" class="nav-link">Услуги</a>
+        <a href="page2.html" class="nav-link">Мастера</a>
+        <a href="page3.html" class="nav-link">Контакты</a>
+    </nav>
+</header>
+
+<div id="services-page">
+    <h2>Наши услуги</h2>
+    
+    <div class="service-section">
+        <h3 class="service-title">Стрижки и Укладка</h3>
+        
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="images/haircut1.jpg">
+                <div class="image-caption">Женская стрижка</div>
+                <div class="image-price">3800₽</div>
+            </div>
+            
+            <div class="image-card">
+                <img src="images/haircut2.jpg">
+                <div class="image-caption">Мужская стрижка</div>
+                <div class="image-price">2500₽</div>
+            </div>
+            
+            <div class="image-card">
+                <img src="images/haircut3.jpg">
+                <div class="image-caption">Укладка</div>
+                <div class="image-price">3000₽</div>
+            </div>
+            
+            <div class="image-card">
+                <img src="images/haircut4.jpg">
+                <div class="image-caption">Детская стрижка</div>
+                <div class="image-price">1700₽</div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="service-section">
+        <h3 class="service-title">Окрашивание волос</h3>
+        
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="images/coloring1.jpg">
+                <div class="image-caption">В один тон</div>
+                <div class="image-price">2000₽</div>
+            </div>
+            
+            <div class="image-card">
+                <img src="images/coloring2.jpg">
+                <div class="image-caption">Омбре</div>
+                <div class="image-price">3500₽</div>
+            </div>
+            
+            <div class="image-card">
+                <img src="images/coloring3.jpg">
+                <div class="image-caption">Мелирование</div>
+                <div class="image-price">2600₽</div>
+            </div>
+            
+            <div class="image-card">
+                <img src="images/coloring4.jpg">
+                <div class="image-caption">Балаяж</div>
+                <div class="image-price">4500₽</div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="service-section">
+        <h3 class="service-title">Макияж</h3>
+        
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="images/makeup1.jpg">
+                <div class="image-caption">Дневной</div>
+                <div class="image-price">1600₽</div>
+            </div>
+            
+            <div class="image-card">
+                <img src="images/makeup2.jpg">
+                <div class="image-caption">Свадебный</div>
+                <div class="image-price">4500₽</div>
+            </div>
+            
+            <div class="image-card">
+                <img src="images/makeup3.jpg">
+                <div class="image-caption">Яркий</div>
+                <div class="image-price">3000₽</div>
+            </div>
+            
+            <div class="image-card">
+                <img src="images/makeup4.jpg">
+                <div class="image-caption">Вечерний</div>
+                <div class="image-price">2500₽</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="service-section">
+        <h3 class="service-title">Ногтевой сервис</h3>
+        
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="images/nails1.jpg">
+                <div class="image-caption">Средняя длина</div>
+                <div class="image-price">1900₽</div>
+            </div>
+            
+            <div class="image-card">
+                <img src="images/nails2.jpg">
+                <div class="image-caption">Короткие</div>
+                <div class="image-price">1500₽</div>
+            </div>
+            
+            <div class="image-card">
+                <img src="images/nails3.jpg">
+                <div class="image-caption">Аппаратный маникюр</div>
+                <div class="image-price">800₽</div>
+            </div>
+            
+            <div class="image-card">
+                <img src="images/nails4.jpg">
+                <div class="image-caption">Длинные ногти</div>
+                <div class="image-price">3200₽</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="service-section">
+        <h3 class="service-title">Спа</h3>
+        
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="images/spa1.jpg">
+                <div class="image-caption">Уход для рук</div>
+                <div class="image-price">1500₽</div>
+            </div>
+            
+            <div class="image-card">
+                <img src="images/spa2.jpg">
+                <div class="image-caption">Уход за волосами</div>
+                <div class="image-price">2100₽</div>
+            </div>
+            
+            <div class="image-card">
+                <img src="images/spa3.jpg">
+                <div class="image-caption">Спа для всего тела</div>
+                <div class="image-price">3600₽</div>
+            </div>
+            
+            <div class="image-card">
+                <img src="images/spa4.jpg">
+                <div class="image-caption">Спа для ног</div>
+                <div class="image-price">1500₽</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="service-section">
+        <h3 class="service-title">Загар</h3>
+        
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="images/tan1.jpg">
+                <div class="image-caption">Автозагар-экспресс</div>
+                <div class="image-price">1200₽</div>
+            </div>
+            
+            <div class="image-card">
+                <img src="images/tan2.jpg">
+                <div class="image-caption">Автозагар-премиум</div>
+                <div class="image-price">2000₽</div>
+            </div>
+            
+            <div class="image-card">
+                <img src="images/tan3.jpg">
+                <div class="image-caption">Сеанс в солярии</div>
+                <div class="image-price">500₽</div>
+            </div>
+            
+            <div class="image-card">
+                <img src="images/tan4.jpg">
+                <div class="image-caption">Абонемент на 10 сеансов</div>
+                <div class="image-price">5000₽</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="service-section">
+        <h3 class="service-title">Чистка лица</h3>
+        
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="images/face1.jpg">
+                <div class="image-caption">Ультразвуковая чистка</div>
+                <div class="image-price">1700₽</div>
+            </div>
+            
+            <div class="image-card">
+                <img src="images/face2.jpg">
+                <div class="image-caption">Комбинированная чистка</div>
+                <div class="image-price">2000₽</div>
+            </div>
+            
+            <div class="image-card">
+                <img src="images/face3.jpg">
+                <div class="image-caption">Пилинг+Чистка</div>
+                <div class="image-price">2000₽</div>
+            </div>
+            
+            <div class="image-card">
+                <img src="images/face4.jpg">
+                <div class="image-caption">Чистка с маской</div>
+                <div class="image-price">1900₽</div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="service-section">
+        <h3 class="service-title">Брови</h3>
+        
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="images/brows1.jpg">
+                <div class="image-caption">Коррекция пинцетом</div>
+                <div class="image-price">500₽</div>
+            </div>
+            
+            <div class="image-card">
+                <img src="images/brows2.jpg">
+                <div class="image-caption">Коррекция воском</div>
+                <div class="image-price">900₽</div>
+            </div>
+            
+            <div class="image-card">
+                <img src="images/brows3.jpg">
+                <div class="image-caption">Окрашивание</div>
+                <div class="image-price">1500₽</div>
+            </div>
+            
+            <div class="image-card">
+                <img src="images/brows4.jpg">
+                <div class="image-caption">Ламинирование</div>
+                <div class="image-price">2000₽</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+</div>
+</div>
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-logo">
+            Velvet
+        </div>
+        
+        <nav class="footer-nav">
+            <a href="index.html" class="footer-nav-link">Главная</a>
+            <a href="index.html"  class="footer-nav-link">О нас</a>
+            <a href="page1.html"  class="footer-nav-link">Услуги</a>
+            <a href="page2.html"  class="footer-nav-link">Мастера</a>
+            <a href="page3.html"  class="footer-nav-link">Контакты</a>
+        </nav>
+        
+        <div class="footer-info">
+            Рабочие часы: <br>
+            пн-чт: 9:00-18:00 <br>
+            пт-вс: 10:00-20:00 <br>
+            Адрес: Невский пр., 15, Санткт-Петербург
+
+        </div>
+        
+        <div class="footer-social">
+            <a href="#" class="social-icon">Phone</a>
+            <a href="#" class="social-icon">Telegram</a>
+            <a href="#" class="social-icon">Instagram</a>
+        </div>
+    </div>
+</footer>
+<script>
+    // Бургер-меню
+    const burger = document.getElementById('burgerBtn');
+    const navMenu = document.getElementById('mainNav');
+
+    burger.addEventListener('click', function() {
+        navMenu.classList.toggle('open');
+        // Блокировка прокрутки при открытом меню (опционально)
+        if (navMenu.classList.contains('open')) {
+            document.body.style.overflow = 'hidden';
+        } else {
+            document.body.style.overflow = '';
+        }
+    });
+
+    // Закрываем меню после клика по любой ссылке
+    document.querySelectorAll('.nav a').forEach(link => {
+        link.addEventListener('click', function() {
+            if (window.innerWidth <= 768 && navMenu.classList.contains('open')) {
+                navMenu.classList.remove('open');
+                document.body.style.overflow = '';
+            }
+        });
+    });
+
+    // При изменении размера окна на десктоп — убираем класс open
+    window.addEventListener('resize', function() {
+        if (window.innerWidth > 768 && navMenu.classList.contains('open')) {
+            navMenu.classList.remove('open');
+            document.body.style.overflow = '';
+        }
+    });
+</script>
+</body>
+</html>
